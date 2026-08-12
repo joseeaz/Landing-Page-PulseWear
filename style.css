@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eeeeee;
+    color: #111;
+    padding-top: 50px;
+}
+
+body > header,
+body > div,
+body > footer {
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+header {
+    height: 110px;
+    background-color: #a9cafa;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 45px;
+}
+
+.logo-img {
+    margin-top: -30px;
+    width: 70px;
+    height: 70px;
+}
+
+nav {
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-size: 11px;
+}
+
+.destaques {
+    background-color: #d9d9d9;
+
+    height: 287px;
+
+    text-align: center;
+
+    padding: 9px 20px 20px;
+}
+
+.destaques h3 {
+    color: #161cff;
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 2px;
+}
+
+.destaques h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+.produto {
+    width: 117px;
+    height: 169px;
+    background-color: white;
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+button {
+    border: none;
+    background-color: #9bc5fa;
+
+    border-radius: 20px;
+
+    padding: 7px 15px;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    margin-top: 16px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.depoimentos {
+    height: 165px;
+
+    background-color: #a9cafa;
+
+    text-align: center;
+
+    padding-top: 8px;
+}
+
+.depoimentos h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.comentarios {
+    display: flex;
+    justify-content: center;
+
+    gap: 80px;
+
+    margin-top: 10px;
+}
+
+.comentario {
+    width: 200px;
+
+    text-align: left;
+
+    position: relative;
+}
+
+.comentario span {
+    color: #1818ff;
+
+    font-size: 35px;
+
+    font-weight: bold;
+
+    position: absolute;
+
+    top: -8px;
+    left: -15px;
+}
+
+.comentario p {
+    font-size: 11px;
+    line-height: 14px;
+
+    margin-top: 20px;
+}
+
+.botao-branco {
+    background-color: white;
+    margin-top: 8px;
+}
+
+.chamada {
+    height: 217px;
+
+    background-color: #d9d9d9;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 60px;
+}
+
+.camisetas {
+    width: 150px;
+    height: 210px;
+}
+
+.imagem-camisetas {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.texto-chamada {
+    margin-top: 5px;
+}
+
+.texto-chamada h1 {
+    font-size: 22px;
+
+    font-weight: normal;
+
+    line-height: 25px;
+}
+
+.texto-chamada h1 span {
+    color: #171cff;
+}
+
+.texto-chamada p {
+    font-size: 16px;
+
+    line-height: 20px;
+
+    margin-top: 10px;
+}
+
+.texto-chamada strong {
+    color: #171cff;
+
+    font-weight: normal;
+}
+
+.texto-chamada button {
+    font-size: 14px;
+
+    padding: 8px 14px;
+
+    margin-top: 10px;
+}
+
+footer {
+    height: 115px;
+
+    background-color: #a9cafa;
+
+    display: flex;
+}
+
+.footer-logo {
+    width: 120px;
+
+    background-color: white;
+
+    text-align: center;
+
+    padding-top: 7px;
+}
+
+.logo-footer {
+    width: 48px;
+    height: 42px;
+    margin: auto;
+}
+
+.footer-logo p {
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.footer-logo small {
+    display: block;
+
+    font-size: 8px;
+
+    margin-top: 12px;
+}
+
+.redes {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    margin-top: 8px;
+
+    font-size: 11px;
+}
+
+.footer-coluna {
+    width: 180px;
+
+    padding: 18px 0 0 43px;
+}
+
+.footer-coluna h3 {
+    font-size: 10px;
+
+    font-weight: normal;
+
+    margin-bottom: 10px;
+}
+
+.footer-coluna a {
+    display: block;
+
+    color: #111;
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    margin-bottom: 2px;
+}
+
+.contato {
+    width: auto;
+
+    padding-left: 20px;
+}
+
+.contato p {
+    font-size: 9px;
+
+    margin-bottom: 5px;
+}
+
+
+
+header,
+.destaques,
+.depoimentos,
+.chamada,
+footer {
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+
+
